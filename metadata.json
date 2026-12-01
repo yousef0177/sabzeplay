@@ -1,0 +1,8 @@
+{
+  "name": "SabzApply Education Portal",
+  "description": "پورتال جامع موسسه مهاجرت تحصیلی و اخذ بورسیه سبز اپلای، بررسی تخصصی پرونده، ارزیابی بورسیه استانی DSU ایتالیا، آلمان و کانادا و کارنامه پذیرش‌های معتبر",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
